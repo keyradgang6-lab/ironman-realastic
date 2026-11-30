@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="ironmanpersian"
+version="0.2.0"
+displayName="Iron Man Persian"
+description="مود فارسی Iron Man با سیستم پیشرفت، مأموریت و Skill Tree."
+[[dependencies.ironmanpersian]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ironmanpersian]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
